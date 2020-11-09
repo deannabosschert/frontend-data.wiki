@@ -1,6 +1,7 @@
 # [Rubric Functional Programming](https://github.com/cmda-tt/course-20-21/blob/master/pages/functional-programming/assessment.md)
 ![screenshot of functional programming rubric](https://github.com/deannabosschert/functional-programming/blob/trunk/_site/assets/img/rubric.png)
 
+Ik had het liefste nog een actor diagram getoond maar dat red ik niet qua tijd 💔 
 
 <details>
   <summary><strong>Table of Contents</strong></summary>
@@ -161,6 +162,9 @@ Het logboek heb ik expres wat informeler gehouden omdat dat mij iets beter repre
 ***
 
 # Opzet dubbele beoordeling
+Check livelink, compleetheid van readme
+--> livelink werkt, readme is compleet
+
 ### APPLICATION FP
 * Student kan laten zien welke FP principes worden toegepast op code. 
 --> in wiki
@@ -176,8 +180,19 @@ Het logboek heb ik expres wat informeler gehouden omdat dat mij iets beter repre
 ### UNDERSTANDING FP
 * Check functioneel patroon dat in de wiki gelinked/gepaste is. Snapt student hoe het beter zou kunnen? Kunnen keuzes verdedigd worden (dit is al ophoging)
 --> als het goed is heb ik hierboven en in de wiki en in codecomments erbij gezet wat allemaal gerefactored zou moeten worden
-* Idealiter is er én cleaning én transforming te zien en een uitleg van FP
+* Idealiter is er én cleaning én transforming te zien en een uitleg van F
 
+### PROCESS
+* Wat heb je geleerd? Hoe meer nieuwe dingen hoe sterker
+--> beetje lastig als herkanser maar ik heb wel veel meer geleerd tov vorig jaar
+* Eigen uitleg van d3 en geleerde features, FP principles, documentatie van update (voor understanding) en experimenten)
+--> heb ik als het goed is behandeld in deze wiki onder de desbetreffende pagina's. De experimenten kun je misschien eerder in m'n logboek terugvinden, maar v1 en v2 alsnog apart gecovered
+
+### QUALITY
+* Denk terug aan readme netheid en uitgebreidheid, structuur van wiki, inhoud readme
+--> i tried
+* Code kwaliteit: naming conventions, comments, niveau van code, consistentie, structuur, separation of concerns
+--> het kan nog veel beter maar heb wel stappen gemaakt hierin
 
 
 ![groenebal](https://media.tenor.com/images/0654487856adee7ac9d5650ee9596f06/tenor.gif)
