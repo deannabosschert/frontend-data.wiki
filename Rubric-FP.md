@@ -160,5 +160,24 @@ Het logboek heb ik expres wat informeler gehouden omdat dat mij iets beter repre
 
 ***
 
+# Opzet dubbele beoordeling
+### APPLICATION FP
+* Student kan laten zien welke FP principes worden toegepast op code. 
+--> in wiki
+* Map en filter worden gebruikt. Er zijn herbruikbare functies geschreven
+--> map en filter zijn beide gebruikt en functies worden herbruikt
+* Er wordt data asynchroon ingeladen (mag met promises)
+--> zowel met async await als met gewone promises
+* Er is een chain van functies die data opschoont in verschillende stappen
+--> yes
+* Complexiteit van opschonen en transformeren data beoordelen
+* Ophoging: FP principes goed toegepast, uitgebreid opschonen/transf data
+
+### UNDERSTANDING FP
+* Check functioneel patroon dat in de wiki gelinked/gepaste is. Snapt student hoe het beter zou kunnen? Kunnen keuzes verdedigd worden (dit is al ophoging)
+--> als het goed is heb ik hierboven en in de wiki en in codecomments erbij gezet wat allemaal gerefactored zou moeten worden
+* Idealiter is er én cleaning én transforming te zien en een uitleg van FP
+
+
 
 ![groenebal](https://media.tenor.com/images/0654487856adee7ac9d5650ee9596f06/tenor.gif)
