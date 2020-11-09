@@ -1,7 +1,7 @@
 # Evaluatie
-Hoe zijn de twee projectweken verlopen?
+Hoe zijn de twee + twee projectweken verlopen?
 
-Zie vooral de rubric; verder vond ik het hartstikke leuk. Ik merk dat ik efficiënter werk en ook sneller leer.
+Zie vooral de rubrics; verder vond ik het hartstikke leuk. Ik merk dat ik efficiënter werk en ook sneller leer.
 Kan voortaan wel wat beter prioriteren maar dat is een neverending story.
 Standups zijn top en mogen er altijd in blijven! De vele colleges zorgen wel voor een FOMO wat resulteert in loss of time omdat ze ook veel energie kosten, maar dat is een persoonlijke issue natuurlijk. Kudo's naar hoeveel colleges er gegeven worden sowieso, geloof dat de meeste mensen een jaar collegegeld betalen voor de hoeveelheid info die je in de TT in maar 6 weken krijgt. Kwaliteit!
 
