@@ -10,7 +10,7 @@ Mijn concept voor dit project beschreven en uitgewerkt, evenals mijn werkwijze. 
 
 ## &#128467; Logboek
 Hierin beschrijf ik per dag wat ik gedaan en geleerd heb en wat ik hiervan vond.
-* [Week 1+2+3 procesverslag](https://github.com/deannabosschert/frontend-data/wiki/Logboek)
+* [Week 1+2+3+4 procesverslag](https://github.com/deannabosschert/frontend-data/wiki/Logboek)
 
 ## 🧹 Data cleaning
 ### 📋 Surveydata
