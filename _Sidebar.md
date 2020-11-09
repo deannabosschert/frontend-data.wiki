@@ -31,4 +31,5 @@
 
 ## 📈 Evaluatie
 * [Evaluatie](https://github.com/deannabosschert/frontend-data/wiki/Evaluatie)
-* [Rubric](https://github.com/deannabosschert/frontend-data/wiki/Rubric)
+* [Rubric Functional Programming](https://github.com/deannabosschert/frontend-data/wiki/Rubric-FP)
+* [Rubric Frontend Data](https://github.com/deannabosschert/frontend-data/wiki/Rubric-FD)
