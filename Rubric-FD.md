@@ -1,5 +1,5 @@
-# [Rubric](https://github.com/cmda-tt/course-20-21/blob/master/pages/functional-programming/assessment.md)
-![screenshot of rubric](https://github.com/deannabosschert/functional-programming/blob/trunk/_site/assets/img/rubric.png)
+# [Rubric Frontend Data](https://github.com/cmda-tt/course-20-21/blob/master/pages/frontend-data/assessment.md)
+![screenshot of frontend data rubric](https://github.com/deannabosschert/frontend-data/blob/trunk/_site/assets/img/rubric.png)
 
 
 <details>
@@ -121,7 +121,7 @@ Alles moet na afloop gedocumenteerd worden (functional patterns bijv.). Of m'n s
 
 ### 5-6  ✅
 - Code adheres to standards
-- Docs cover what the project is and does	
+- Docs cover what the project is and does
 
 ### 7-8 ❓✅
 - Code quality is good and enforced
