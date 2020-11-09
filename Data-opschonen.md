@@ -58,13 +58,15 @@ Ik haalde de data op middels
 ```js
 module.exports = function getData(datasource, variable) { // get data from questionnaire file
   return new Promise((resolve, reject) => {
-    const colors = datasource.map(item => ({
+    const colors = datasource.filter(item => ({
       [variable]: item[variable]
     }))
     resolve(colors)
   })
 }
 ```
+
+Eigenlijk zou ik volgens FP-principe, een aparte functie voor fetchen en aparte functie voor filteren moeten gebruiken.
 
 ### Hex (#) toegevoegd
 Waar geen '#' voor stond, heb ik een '#' voor geplaatst.
