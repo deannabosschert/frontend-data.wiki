@@ -158,7 +158,13 @@ datasource.map(person => ({
 ## Zondag
 Ook dingen gedaan
 
-## maandag
+## Maandag
 * Vormgeving 2 kickoff 's ochtends gevolgd
 * Frontend Data kickoff 's ochtends gevolgd, was wat leuker
-* Project Web kickoff 's middag
+* Project Web kickoff 's middags
+* College Danny 's middags gevolgd
+* De repos van functional programming en frontend data, gescheiden en opgeschoond (ik probeerde eerst te rotzooien met een mirror repo omdat ik graag m'n commits mee wilde nemen maar helaas)
+* Rubric van Functional programming een update gegeven
+* Functional programming afgesloten 
+* Rubric van Frontend Data uitgeschreven en toegevoegd aan wiki
+* Wiki-pagina's gecopypaste van FP naar FD
