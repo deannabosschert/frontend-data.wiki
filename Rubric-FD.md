@@ -1,5 +1,5 @@
 # [Rubric Frontend Data](https://github.com/cmda-tt/course-20-21/blob/master/pages/frontend-data/assessment.md)
-![screenshot of frontend data rubric](https://github.com/deannabosschert/frontend-data/blob/trunk/_site/assets/img/rubric.png)
+![screenshot of frontend data rubric](https://cleanshot-cloud-fra.s3.eu-central-1.amazonaws.com/media/8774/iioLqx7iOgMg6w9b8M4z1Z5N4yNMowGC58JXpz3G.jpeg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA5MF2VVMNIDEEYCNL%2F20201109%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20201109T152508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Signature=8bc54e5e1baf3019178eb0e78f7e4e5127c06922954dd68bf3d1e49da95fe635)
 
 
 <details>
@@ -55,33 +55,32 @@
 
 
 # 〽️ Application of subject matter
-Alles moet vooral gewoon nog even binnen d3 geladen worden.
-
 ### 1-2
-- ✅ Git, is used
+- ✅ Git is used
+- ✅ D3 is used
 - ✅ The project runs without errors
 - ❓ Data is loaded with d3
 - ❓ There is a representation of data
 
-### 3-4 ❓
+### 3-4
 - Data is rendered with d3
 - Interpreting the representation is easier that interpreting the data itself
 
-### 5-6 ✅
-- Functional patterns are used to clean and transform data.
+### 5-6 
+- Data is transformed      
+- The data in the visualization is changed using the d3 update pattern to make an interactive representation        
 
 ### 7-8
-- ❓ Representation and use of d3 go beyond an example.
-- ✅ Code is set up in a modular way and has no unexpected side effects
+- Representation and use of d3 go beyond an example.
+- There are demonstrable additions like well-chosen interaction methods, animation, multiple chart types, or user input
 
-### 9-10 ❓
+### 9-10 
 - 😱 The way the student applies subject matter is more advanced than what they were taught in class; let’s switch places
 
 
 ***
 
 # ✅ Understanding
-Alles moet na afloop gedocumenteerd worden (functional patterns bijv.). Of m'n structuur easily understood is en m'n keuzes okay zijn geweest, moeten jullie zelf maar kijken :)
 
 ### 1-2 ✅
 - There is substantial own code
@@ -95,15 +94,15 @@ Alles moet na afloop gedocumenteerd worden (functional patterns bijv.). Of m'n s
 ### 5-6 ✅
 - The student can explain every part of their code
 - The student can explain how everything works together
-- The student can explain why patterns are used instead of alternatives
+- The student can explain why software are used instead of alternatives
 - The project is structured logically
 
 ### 7-8 ✅❓
 - The project is complex but can easily be understood
-- Alternatives to patterns covered in class was used that were great choices
+- Alternatives to software covered in class was used that were great choices
 
 ### 9-10 ❓
-- 🤓 The student deeply understands functional programming and can create their own functional code flows
+- 🤓 The student deeply understands JavaScript and a geeky / nerdy conversation can be held about this
 
 ***
 
