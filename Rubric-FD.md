@@ -133,7 +133,6 @@ Alles moet na afloop gedocumenteerd worden (functional patterns bijv.). Of m'n s
 ***
 
 # 〽️ Process
-Hiervoor moet ik m'n logboek nalopen, netjes maken en de techstack uitschrijven (en m'n keuzes/iteraties hierin)
 
 ### 1-2	✅
 - Process is partially documented in the wiki

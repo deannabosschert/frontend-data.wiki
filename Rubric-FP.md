@@ -57,6 +57,8 @@
 # ✅ Application of subject matter
 Ik heb ervoor gekozen data niet met d3 te laden, maar met fetch op te vragen zodat ik het cleanen van de data server side kan doen, en het renderen van de charts client side. Performance first, toch? <3 (of ik begrijp het verkeerd en met 'loaded with d3' wordt puur het laden van de charts met d3 bedoeld haha)      
 
+Ik had verder beter wel flink meer gebruik kunnen maken van de .map.filter.reduce-trilogie zoals covered in m'n documentatie.
+
 ### 1-2
 -  ✅ Git, is used   
 -  ✅ The project runs without errors     
