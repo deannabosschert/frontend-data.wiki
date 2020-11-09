@@ -1,8 +1,6 @@
 # [Rubric Functional Programming](https://github.com/cmda-tt/course-20-21/blob/master/pages/functional-programming/assessment.md)
 ![screenshot of functional programming rubric](https://github.com/deannabosschert/functional-programming/blob/trunk/_site/assets/img/rubric.png)
 
-Ik had het liefste nog een actor diagram getoond maar dat red ik niet qua tijd 💔 
-
 <details>
   <summary><strong>Table of Contents</strong></summary>
 
@@ -114,6 +112,9 @@ De functional patterns zijn gedocumenteerd hier in de wiki onder [data-opschonen
 
 # ✅ Quality
 Zoals je ziet heb ik heel veel tijd gestoken in het schrijven van de wiki-pagina's en het itereren, de enige issue is misschien de crossover van Nederlandse taal en Engelse taal maar ik ga ervanuit dat de meeste Nederlandse developers bilingual zijn :)
+
+Ik had het liefste nog een actor diagram getoond maar dat red ik niet qua tijd 💔 
+
 
 ### 1-2
 - ✅ The project is handed in on time
