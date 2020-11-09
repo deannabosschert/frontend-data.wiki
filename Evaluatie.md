@@ -17,8 +17,14 @@ Standups zijn top en mogen er altijd in blijven! De vele colleges zorgen wel voo
 Okay ik wil even gaan voor #humblebrag met m'n hoeveelheid commits enzo.   
 Nog steeds sadlife dat de commits van m'n tijdelijke tweede account hier niet bijzitten.
 
-<img src="https://cleanshot-cloud-fra.s3.eu-central-1.amazonaws.com/media/8774/Hb10Umew5R7s1CESSxGGXftb2eiVkPEKAYmDk5DL.jpeg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA5MF2VVMNIDEEYCNL%2F20201109%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20201109T164228Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Signature=5f95722326e7ba003cd498017280e1981faeb5b6957b6407ac7f66fbd0a679d5" alt="screenshot of stats" style="display: inline-block;"  height="250">
- <img src="https://cleanshot-cloud-fra.s3.eu-central-1.amazonaws.com/media/8774/uzAbwLBSnZEdAucOcBkfnBhiFGxcqM1xiDdtFATs.jpeg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA5MF2VVMNIDEEYCNL%2F20201109%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20201109T164324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Signature=2060fc0f3c686ddc3f7aac07c8ec99d4e190998cf91e643417152e8524e3fa94" alt="screenshot of commits" style="display: inline-block;"  height="250">
+ <img src="https://cleanshot-cloud-fra.s3.eu-central-1.amazonaws.com/media/8774/uzAbwLBSnZEdAucOcBkfnBhiFGxcqM1xiDdtFATs.jpeg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA5MF2VVMNIDEEYCNL%2F20201109%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20201109T164324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Signature=2060fc0f3c686ddc3f7aac07c8ec99d4e190998cf91e643417152e8524e3fa94" alt="screenshot of commits" style="display: inline-block;"  height="150">
+ <img src="https://cleanshot-cloud-fra.s3.eu-central-1.amazonaws.com/media/8774/g6WBxxmcG4rC8vMGwFW3hRyGL6hgfzlDlbQSDLva.jpeg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA5MF2VVMNIDEEYCNL%2F20201109%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20201109T165800Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Signature=6432d379e35f2dee2e2fe2d6955a78b6c8ceede469ad1559248c1cc01a8b8df4" alt="screenshot of commits" style="display: inline-block;"  height="150">
+
+
+
+
+<img src="https://cleanshot-cloud-fra.s3.eu-central-1.amazonaws.com/media/8774/Hb10Umew5R7s1CESSxGGXftb2eiVkPEKAYmDk5DL.jpeg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA5MF2VVMNIDEEYCNL%2F20201109%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20201109T164228Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Signature=5f95722326e7ba003cd498017280e1981faeb5b6957b6407ac7f66fbd0a679d5" alt="screenshot of stats" style="display: inline-block;"  height="300">
+
 
 Ook rip dat ik door m'n rebase zo'n 100 commits ben verloren in m'n contributions maar hey we hadden wel leuke candycorn-kleurtjes die dag.
 
