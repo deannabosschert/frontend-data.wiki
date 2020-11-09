@@ -179,5 +179,6 @@ datasource.map(person => ({
 * Logboek een update gegeven
 * Miniacceptatie dat ik misschien nu het beste alles volledig presentable kan maken voor Functional Programming, en in FD gewoon op natural wijze door kan werken ipv dat ik alles nu gestrest door elkaar ga yeeten en dan een hele nare code oplever waar ik niets aan heb en het niet doet
 * Oftewel; FP ga ik laten beoordelen, FD kan ik denkik beter herkansen. Wel herkansen alsin; over twee weken zodat ik wel simultaniously eindig met de TT als de rest, maar dan kan ik tenminste wel een decent product opleveren ipv dat ik nu alsnog alles afraffel as per usual
+* Project board voor Frontend Data aangemaakt zodat ik weer vanaf 'scratch' m'n project kan structureren
 
 ## Dinsdag
