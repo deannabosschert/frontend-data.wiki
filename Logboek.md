@@ -1,4 +1,5 @@
 Disclaimer: dit logboek is uit de losse pols geschreven en zal voor een beoordeling ofc nog een stuk netter worden geschreven :)
+Sidenote: ik ben mij bewust van de mengelmoes van tegenwoordige tijd en verleden tijd, stiekem vind ik het best leuk staan dus laat ik het zo.
 
 # Week 1
 ## Maandag
@@ -16,27 +17,24 @@ Disclaimer: dit logboek is uit de losse pols geschreven en zal voor een beoordel
 - Gezeik met account weer terugzetten
 - Wiki klaarmaken
 - File structure bepalen
-- Curranfilmpies bekijken
+- Meer Curranfilmpies bekijken
 
 ## Woensdag
 - Kijken naar wat ik al handmatig gecleaned heb en wat een nuttige bijbehorende functie zou zijn geweest (zie docs van Datavisualisatie 2+3)
-- Poging tot het schrijven van een complex scripje waarmee ik data lokaal wegschrijf op nette wijze, bij nader inzien laat ik dat even lekker voor wat het is en parkeer ik dat wel op een aparte branch.
-
+- Poging tot het schrijven van een complex scriptje waarmee ik data lokaal wegschrijf op nette wijze, bij nader inzien laat ik dat even lekker voor wat het is en parkeer ik dat wel op een aparte branch. Duurde best wel ongelooflijk lang namelijk.
 
 ## Donderdag
-- Blokken voor m'n herkansing van DV2
-- Wiki updaten met wat ik aan data cleaning uitgevoerd heb
-
+- Blokken voor m'n herkansing van DV2 (is een 8 geworden, profit!)
+- Wiki updaten met wat ik tot nu toe aan data cleaning uitgevoerd heb
 
 ## Vrijdag
-Vragen tijdens gesprek:
+Vragen tijdens gesprek opgesteld:    
 * Wat is handig qua folder structure? Of iig organisatie?  
-Voor nu mss het chillste om 1 kolom te pakken en daar een js file voor te maken per stuk?   
+* Voor nu mss het chillste om 1 kolom te pakken en daar een js file voor te maken per stuk?   
 Om iig een grosse tijdsverspilling aan een wegschrijfscriptje te voorkomen want dat was woensdag geen succes lol, en dan kan je wat makkelijker/sneller doorpakken. Beetje het codepen-idee.
 
 ## Zaterdag
 Lots of 💤 's
-
 
 ## Zondag
 More 😴 's
@@ -55,21 +53,22 @@ More 😴 's
 * Alles weer naar EJS omgezet en 11ty voor de output van een static site ivm privacygevoelige data van enquete
 * Modules refactored
 * Alles weer naar Nunjucks omgezet en data dynamisch gerenderd
-
+* Bovenstaande klinkt alsof het snel ging maar dat duurde makkelijk van 's ochtends vroeg tot 's avonds laat
 
 ## Woensdag
-- [ ] Nieuwe branch aanmaken voor splitsen van enquête-exercise en Volkskrant-opdracht
-- [x] Readme updaten
-- [x]  Onderzoeksvragen uitwerken en aanvullen
-- [ ]  Bijbehorende datasets zoeken een variabelen noteren
-- [ ]  Schets maken van mogelijke visualisatie(s) van deze data
+* Ik zou een nieuwe branch aanmaken voor splitsen van enquête-exercise en Volkskrant-opdracht, nog niet aan toegekomen
+* Readme een update gegeven
+* Onderzoeksvragen uitgewerkt en aangevuld
+* Bijbehorende datasets zoeken
+* Ik zou een schets maken van mogelijke visualisatie(s) van deze data, dit heb ik uiteindelijk alleen in woorden gedaan.
 * Wiki uitgewerkt met alles (issues, peer reviews, etc)
 
 ## Donderdag
 * College(s) gevolgd
-* Geprobeerd m'n github credentials weer terug naar m'n main account te krijgen maar dat is echt een gedrocht van een taak. Laptop besluit nu ook om ermee te kappen voor vandaag, pittig irritant.
+* Geprobeerd m'n GitHub credentials weer terug naar m'n main account te krijgen maar dat is echt een gedrocht van een taak. Laptop besluit nu tijdens het schrijven van dit stukje ook om ermee te kappen voor vandaag, pittig irritant.
 * Is om 18:00 eindelijk gelukt
 * Daarna geprobeerd om `git rebase`-dingen te fixen voor de commits die ik al had gedaan, heb dat uitgeprobeerd bij m'n repo [datavis-23](https://github.com/deannabosschert/datavis-23/) en is wel okay maar ik weet niet of ik nog tegen problemen aan ga lopen daarmee tijdens FP dus dat laat ik even lekker zitten voor na de beoordeling
+* Naturally heb ik dit nog twee keer geprobeerd zonder succes
 * Alle code gerefactored voor de peer reviews
 * Issue template geschreven voor de rubric
 * Rubric-page in wiki aangemaakt
@@ -82,83 +81,84 @@ datasource.map(person => ({
     eyeColor: person.oogKleur
   }))
 ```
-, de key 'eyeColor' en de value 'oogKleur' dynamisch kon maken. Heb dingen geprobeerd met object.keys, valueOf, map.set etc maar geeeen idee.
+, de key 'eyeColor' en de value 'oogKleur' dynamisch kon maken. Heb dingen geprobeerd met object.keys, valueOf, map.set etc maar geeeen idee. 
 
 ## Vrijdag
-- hhhhh geprobeerd meer functions te adden, ruzie met regex en vooral functies waarbij ik wat wil doen met een nummer maar ie continu als string mee wordt gegeven
- met rgb is het echt een ramp iig
-- rendert iig nu wel allemaal
-- wiki update gegeven
-- folder structure herstructured
-- zie commits
-- project board aangemaakt
-- issues gemaakt met to-do's
+- Geprobeerd meer functions te adden, ruzie met regex en vooral functies waarbij ik wat wil doen met een nummer maar ie continu als string mee wordt gegeven. Met rgb was dit echt een ramp aangezien ik probeerde m'n eigen converter te schrijven en dit de enige issue was. Uiteindelijk heb ik mij erbij neergelegd en maar een package gebruikt.
+- Het rendert nu wel allemaal
+- Wiki een update gegeven
+- Folder structure herstructured
+- Heel veel gecommit
+- Project board aangemaakt
+- Issues gemaakt met to-do's
 
 ## Zaterdag
-foto's bewerkt, getoured met de auto, boswandeling (unrelated allemaal maar hey nice to know)
+* Foto's bewerkt, getoured met de auto, boswandeling (unrelated allemaal maar hey, nice to know voor de volledigheid).
 
 ## Zondag
-project board geüpdated, aan de variable-issue gezeten
+* Project board geüpdatet, aan de variable-issue gezeten. Heb de vraag maar gesteld in Teams.
 
 # Week 3
 ## Maandag
-* Hele dag in video calls gezeten met eerstejaars    
-* wel standup gehost     
-* alle functies functional gemaakt    
-* nog een column geadd voor surveydatacleaning    
-* functies geadd aan wiki    
+* Hele dag in video calls gezeten met eerstejaars voor ISGA-project    
+* De supportgroup-standup gehost     
+* Alle functies, daadwerkelijk functional gemaakt    
+* Nog een column geadd voor surveydatacleaning    
+* De documentatie voor deze functies geadd aan wiki    
 
 
 ## Dinsdag
 * Layout gefixt van vorige pr
-* zekkie reviewed
+* Zekkie gepeerreviewed
 * Wat issues weggewerkt
-* bar chart gemaakt met d3 (vizhub)
-* nog ff twee columns geadd en gestyled voor de funz
+* Bar chart gemaakt met d3 (vizhub)
+* Nog even twee columns geadd en gestyled voor de funz
 * Rubric-pagina gemaakt en geadd aan de wiki
 * Rubric-issue template gemaakt
-* functional patterns && programming uitleg aan wiki geadd
-* Tech stack geadd aan wiki
-* Issues uitgeschreven
-* Workflow-pagina gemaakt
-* Stukje geschreven over functional programming
-* Stukje bij evaluatie geschreven
+* Functional patterns && programming uitleg aan wiki geadd
+* Tech stack geadd aan wiki (wat ik gebruik aan technische dingen)
+* Issues uitgeschreven en aan wiki toegevoegd
+* Workflow-pagina gemaakt in de wiki
+* Stukje geschreven over Functional Programming in de wiki
+* Stukje bij evaluatie geschreven in de wiki
 * Readme aangevuld & opgeschoond
 
 ## Woensdag
-* Pagina van d3js uitgewerkt/uitgeschreven
+* Pagina van d3js uitgewerkt/uitgeschreven in de wiki
 * Illustraties daarbij gemaakt en toegevoegd aan de wiki
 * Colleges gevolgd
-* Issue met icloud opgelost (soortvan)
+* Issue met icloud waarbij ik inene allemaal duplicate bestanden had, opgelost (soortvan)(met black friday koop ik een nieuwe externe harde schrijf en gooi ik daar alles op zodat ik m'n laptop weer kan formatteren).      
 * Refactoring betreft file names
 * 💤 's ingehaald
 
 ## Donderdag
-* 9:00-9:30 beoordelingen isga doen
-* 9:30-10:00 standup
-* 10:30-13:00 meer beoordelingen
+* 9:00-9:30 beoordelingen ISGA gedaan
+* 9:30-10:00 Kickoff met college frontend data
+* 10:30-13:00 meer beoordelingen van ISGA
 * 1300-1400 psych
-* 1400-1500 voorbereiding presentaties
---> alles op een nieuwe wiki-page gezet om zo focus te behouden op waar ik feedback op had willen hebben
-rond 17:10 klaar met alle presentaties
-hierna feedback verder uitgeschreven en de wiki page aangevuld/afgemaakt
+* 1400-1500 voorbereiding presentaties voor de Volkskrant
+* Hiervoor heb ik alles op een nieuwe wiki-page gezet om zo focus te behouden op waar ik feedback op had willen hebben
+* Rond 17:10 klaar met alle presentaties
+* Hierna feedback verder uitgeschreven en de 'presentaties'-wiki page aangevuld/afgemaakt
 
 ## Vrijdag
-Kickoff 's ochtends gevolgd
-Call over frontend 1
-Wat nakijken
-Hele dag thuis schoonmaken (weer eens wat anders dan alleen data)
+* Kickoff van frontend data 's ochtends gevolgd
+* Call over Frontend 1
+* ISGA-nakijken
+* Hele dag thuis schoonmaken (weer eens wat anders dan alleen data)
 
 ## Zaterdag
-Bugfix voor github pages; permalinks deden whack (nu nog steeds maar valt te overzien)
-Mail gestuurd over de dataset
-Dataset ontvangen, wiki en readme een update gegeven
-Datapunten uitgeschreven
-concept-wiki aangevuld en readme ook
-Verder met datasets
+* Bugfix voor github pages; permalinks deden whack (nu nog steeds maar valt te overzien)
+* Mail gestuurd over de dataset (formele doch informele mails moet je 4x refactoren)
+* Dataset ontvangen, wiki en readme een update gegeven
+* Datapunten uitgeschreven en toegevoegd aan wiki+readme
+* Concept-wiki aangevuld en readme ook
+* Verder met datasets exploreren
 
 ## Zondag
 Ook dingen gedaan
 
 ## maandag
-lijst aan struggles
+* Vormgeving 2 kickoff 's ochtends gevolgd
+* Frontend Data kickoff 's ochtends gevolgd, was wat leuker
+* Project Web kickoff 's middag
