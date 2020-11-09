@@ -57,7 +57,7 @@
 # ✅ Application of subject matter
 Ik heb ervoor gekozen data niet met d3 te laden, maar met fetch op te vragen zodat ik het cleanen van de data server side kan doen, en het renderen van de charts client side. Performance first, toch? <3 (of ik begrijp het verkeerd en met 'loaded with d3' wordt puur het laden van de charts met d3 bedoeld haha)      
 
-Ik had verder beter wel flink meer gebruik kunnen maken van de .map.filter.reduce-trilogie zoals covered in m'n documentatie.
+Ik had verder beter wel flink meer gebruik kunnen maken van de .map.filter.reduce-trilogie zoals covered in m'n documentatie. Voor FP heb ik eigenlijk geen specifiek doeleinde voor .reduce gevonden, behalve het outputten naar de browser maar dat had een bepaalde voorwaarde waardoor ik het daarin niet toe kon passen.
 
 ### 1-2
 -  ✅ Git, is used   
@@ -66,7 +66,7 @@ Ik had verder beter wel flink meer gebruik kunnen maken van de .map.filter.reduc
 -  ✅ There is a representation of data    
 
 ### 3-4
-Het is bij FD makkelijker om naar m'n chart te kijken dan om zelf door de gigantische dataset heen te spitten. Voor de demonstration van FP heb ik alles momenteel gerendered met Eleventy. Was ook een klus.
+Het is bij FD makkelijker om naar m'n chart te kijken dan om zelf door de gigantische dataset heen te spitten. Voor de demonstration van FP heb ik alles momenteel gerendered met Eleventy. Was ook een klus, heb het er hopelijk leuker uit laten zien dan een losse array.
 
 -  ✅ Data is rendered with d3    
 -  ✅ Interpreting the representation is easier that interpreting the data itself
