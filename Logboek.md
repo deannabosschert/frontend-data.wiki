@@ -156,7 +156,11 @@ datasource.map(person => ({
 * Verder met datasets exploreren
 
 ## Zondag
-Ook dingen gedaan
+* Nieuwe functies voor RDW-data geschreven
+* Geprobeerd data te fetchen met d3 om er na een halve dag achter te komen dat dat wat lastig gaat serverside L M A O
+* Fetch dan ook nu gewoon de data met node-fetch en heb besloten dat ik d3 lekker clientside ga doen
+* Data opgehaald van verschillende datasets van RDW om te exploreren en de eerste cleaning functies te gaan schrijven
+* Kleine existential crisis omdat ik niet wist of m'n concept viable is (is dat het juiste woord?idk ,idc)
 
 ## Maandag
 * Vormgeving 2 kickoff 's ochtends gevolgd
@@ -164,7 +168,16 @@ Ook dingen gedaan
 * Project Web kickoff 's middags
 * College Danny 's middags gevolgd
 * De repos van functional programming en frontend data, gescheiden en opgeschoond (ik probeerde eerst te rotzooien met een mirror repo omdat ik graag m'n commits mee wilde nemen maar helaas)
+* FP is nu alleen surveydata, FD is nu alleen RDWData
+* Readme en wiki's hierop aangepast
 * Rubric van Functional programming een update gegeven
-* Functional programming afgesloten 
 * Rubric van Frontend Data uitgeschreven en toegevoegd aan wiki
 * Wiki-pagina's gecopypaste van FP naar FD
+* Kleine refactordingetjes in FP in code en in wiki
+* Issues afgerond in FP
+* Netlify build gefixt voor zowel FP als FD (ugly fix, je krijgt een biertje tegoed als je weet wat het was en hoe ik het het "opgelost")
+* Logboek een update gegeven
+* Miniacceptatie dat ik misschien nu het beste alles volledig presentable kan maken voor Functional Programming, en in FD gewoon op natural wijze door kan werken ipv dat ik alles nu gestrest door elkaar ga yeeten en dan een hele nare code oplever waar ik niets aan heb en het niet doet
+* Oftewel; FP ga ik laten beoordelen, FD kan ik denkik beter herkansen. Wel herkansen alsin; over twee weken zodat ik wel simultaniously eindig met de TT als de rest, maar dan kan ik tenminste wel een decent product opleveren ipv dat ik nu alsnog alles afraffel as per usual
+
+## Dinsdag
