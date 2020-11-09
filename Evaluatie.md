@@ -13,6 +13,20 @@ Standups zijn top en mogen er altijd in blijven! De vele colleges zorgen wel voo
 
 
 ***
+# Stats
+Okay ik wil even gaan voor #humblebrag met m'n hoeveelheid commits enzo.   
+Nog steeds sadlife dat de commits van m'n tijdelijke tweede account hier niet bijzitten.
+
+<img src="https://cleanshot-cloud-fra.s3.eu-central-1.amazonaws.com/media/8774/Hb10Umew5R7s1CESSxGGXftb2eiVkPEKAYmDk5DL.jpeg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA5MF2VVMNIDEEYCNL%2F20201109%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20201109T164228Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Signature=5f95722326e7ba003cd498017280e1981faeb5b6957b6407ac7f66fbd0a679d5" alt="screenshot of stats" style="display: inline-block;"  height="250">
+ <img src="https://cleanshot-cloud-fra.s3.eu-central-1.amazonaws.com/media/8774/uzAbwLBSnZEdAucOcBkfnBhiFGxcqM1xiDdtFATs.jpeg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA5MF2VVMNIDEEYCNL%2F20201109%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20201109T164324Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Signature=2060fc0f3c686ddc3f7aac07c8ec99d4e190998cf91e643417152e8524e3fa94" alt="screenshot of commits" style="display: inline-block;"  height="250">
+
+Ook rip dat ik door m'n rebase zo'n 100 commits ben verloren in m'n contributions maar hey we hadden wel leuke candycorn-kleurtjes die dag.
+
+<img src="https://cleanshot-cloud-fra.s3.eu-central-1.amazonaws.com/media/8774/2TyCg6b2AO1CMtCiePab2zqGibg50JseFw63rmsb.jpeg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA5MF2VVMNIDEEYCNL%2F20201109%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20201109T163336Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Signature=2325d32d87f22ffab7091e40d7d2aa2b6a509c4ba880e4bd369fa11c2dd086c6" alt="contributions" style="display: inline-block;"  height="250">
+
+<img src="https://cleanshot-cloud-fra.s3.eu-central-1.amazonaws.com/media/8774/MGL0SozsqiFeThf9FfvRUro11UFZbjQ0hQzDvLZz.jpeg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA5MF2VVMNIDEEYCNL%2F20201109%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20201109T163702Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Signature=0bb54666d740849f13bc40c08c7218cc41df9704ef5d2fe81c53f189dbdec160" alt="candycorn contributions" style="display: inline-block;"  height="250">
+
+<img src="https://cleanshot-cloud-fra.s3.eu-central-1.amazonaws.com/media/8774/5DTFTsM4pNYosOe1d6fC5OfUaDkplYrtnuhU4DED.jpeg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA5MF2VVMNIDEEYCNL%2F20201109%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20201109T163709Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Signature=d530ed3c4d7c1eac14ce19bc18735222382460bf5e71f3a569c519ead2b09380" alt="candycorn contributions" style="display: inline-block;"  height="250">
 
 ***
 
