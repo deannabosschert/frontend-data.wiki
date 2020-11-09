@@ -12,6 +12,10 @@ Standups zijn top en mogen er altijd in blijven! De vele colleges zorgen wel voo
 
 
 
+***
+
+***
+
 
 ### Bronnen
 Ja hier is eigenlijk verder niet een supergoede plek voor en het is niet heeeeel relevant maar wel waard om te noteren ergens:
