@@ -23,7 +23,7 @@ Hierin beschrijf ik per dag wat ik gedaan en geleerd heb en wat ik hiervan vond.
 
 
 ## &#9881;&#128221; Documentatie
-* [Functional Programming](https://github.com/deannabosschert/frontend-data/wiki/frontend-data)
+* [Functional Programming](https://github.com/deannabosschert/frontend-data/wiki/functional-programming)
 * [Techstack](https://github.com/deannabosschert/frontend-data/wiki/Techstack)
 
 ## 🖊️ Notes
