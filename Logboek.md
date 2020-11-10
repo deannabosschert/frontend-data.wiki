@@ -182,3 +182,4 @@ datasource.map(person => ({
 * Project board voor Frontend Data aangemaakt zodat ik weer vanaf 'scratch' m'n project kan structureren
 
 ## Dinsdag
+* Probleempje met fetch dus terug naar Curran
