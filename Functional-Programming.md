@@ -143,6 +143,13 @@ Deze is mooi: https://medium.com/poka-techblog/simplify-your-javascript-use-map-
 
 Je kunt beter lege items niet zomaar eruit jassen, maar opvullen (- Danny)   
 
+## Asynchronous programming
+#### Synchroon
+> Je gaat naar het winkelcentrum voor schoenen. Je gaat erheen, de winkel in, koopt schoenen, gaat weer naar buiten, en gaat weer naar huis
+
+#### Asynchroon   
+> Je zoekt naar schoenen online, bestelt ze, gaat de komende 2 dagen iets anders leuks doen, en dan worden je schoenen bezorgd.
+
 # Hoe heb ik dit toegepast?
 _(en wat zou ik nog kunnen refactoren)_     
 Ik heb zo veel mogelijk m'n filterfuncties opgedeeld in modules; zo bleef ik met steeds kleinere functies over.     
