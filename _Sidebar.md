@@ -20,6 +20,9 @@
 ### 🚗 🦠 RDW-data
 * [Data-cleaning](https://github.com/deannabosschert/frontend-data/wiki/Data-cleaning)
 
+### 💠 Al mijn patterns
+* [Functional Patterns](https://github.com/deannabosschert/frontend-data/wiki/Functional-patterns)
+
 ## &#9881;&#128221; Documentatie
 * [Functional Programming](https://github.com/deannabosschert/frontend-data/wiki/functional-programming)
 * [Techstack](https://github.com/deannabosschert/frontend-data/wiki/Techstack)
