@@ -115,3 +115,6 @@ function removeWhitespace(data, variable) {
   })
 }
 ```
+
+## Verder
+Ik kom op een aantal plaatsen in de wiki nogmaals terug op mijn gebruik van Functional Patterns; zie bijvoorbeeld [deze paragraaf](https://github.com/deannabosschert/frontend-data/wiki/functional-programming#hoe-heb-ik-dit-toegepast) voor meer toepassingen.
