@@ -182,4 +182,9 @@ datasource.map(person => ({
 * Project board voor Frontend Data aangemaakt zodat ik weer vanaf 'scratch' m'n project kan structureren
 
 ## Dinsdag
-* Probleempje met fetch dus terug naar Curran
+* Probleempje met fetch dus terug naar Curran.      
+* Stomme fixes.    
+
+# Woensdag
+Body says no, imma herkans frontend data en rond fp volledig af vandaag     
+*  Peer review template geschreven
