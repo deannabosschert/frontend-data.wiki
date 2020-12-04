@@ -1,4 +1,7 @@
 ## Functional programming
+_nav college Justus Sturkenboom, minor WebDev 2020_
+
+
 TL;DR: je houdt je variabelen binnen de functies, cluttered daarmee niet de global scope en zorgt er zo voor dat je code alleen bestaat uit blokken die al geprocessede info eruit yeeten.
 
 
