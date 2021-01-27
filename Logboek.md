@@ -198,3 +198,6 @@ Body says no, imma herkans frontend data en rond fp volledig af vandaag
 - D3Vienno back in my living room
 - https://www.d3-graph-gallery.com/intro_d3js.html is t o p
 - Importeren van local data is echt een pain in the a s s , zeker als het d3.json is
+
+- Ik kom er vandaag pas achter dat VSC gewoon whole ass ingebakken functionaliteiten heeft voor opsplitsen in modules
+da's gemiddeld 3 uur van vandaag alleen al dat ik niet terugkrijg
