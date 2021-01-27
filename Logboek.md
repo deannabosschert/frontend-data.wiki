@@ -194,3 +194,6 @@ Body says no, imma herkans frontend data en rond fp volledig af vandaag
 - Alles omgegooid naar client-side data fetching+cleaning ivm d3-gebruik
 - Modules modules modules
 - Lolok vet lang gezeten op een bug wat uiteindelijk met 11ty te maken had
+
+- D3Vienno back in my living room
+- https://www.d3-graph-gallery.com/intro_d3js.html is t o p
