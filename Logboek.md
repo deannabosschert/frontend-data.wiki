@@ -193,3 +193,4 @@ Body says no, imma herkans frontend data en rond fp volledig af vandaag
 ## Heeeele lange tijd later
 - Alles omgegooid naar client-side data fetching+cleaning ivm d3-gebruik
 - Modules modules modules
+- Lolok vet lang gezeten op een bug wat uiteindelijk met 11ty te maken had
