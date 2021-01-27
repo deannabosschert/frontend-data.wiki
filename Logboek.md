@@ -188,3 +188,8 @@ datasource.map(person => ({
 # Woensdag
 Body says no, imma herkans frontend data en rond fp volledig af vandaag     
 *  Peer review template geschreven
+
+
+## Heeeele lange tijd later
+- Alles omgegooid naar client-side data fetching+cleaning ivm d3-gebruik
+- Modules modules modules
