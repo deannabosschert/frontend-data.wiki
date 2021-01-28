@@ -1,5 +1,8 @@
 ### Data Cleaning van de RDW-datasets
-# Stap 1: Data ophalen
+# Stap 1: Init
+
+![appjs](https://cleanshot-cloud-fra.s3.eu-central-1.amazonaws.com/media/8774/Z34hNBFqzXbsLpdeUXKf3wpQoapgVxjS8mfkkQET.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEHgaDGV1LWNlbnRyYWwtMSJGMEQCIHnSdOnDeAyzDLMWTqwPixkJG2MP%2FSQNV0kAMU%2FJ%2B%2FJDAiAmwd%2FcOGbkVCU%2BrpPg2iUIqhhSbt15oa2X9YlCNn58dyrZAQhiEAAaDDkxOTUxNDQ5MTY3NCIMKwcEl79jXYFo%2BxkwKrYBE0O4FpWbbb9QgjgHkRECT5go6a15rGhSXH1g849kOuhmNoSUFuI8rb1UfdwVpftxpA56Kty06m09Xlf%2FFGZ1Gg1yrebWN2MPSUYtjYGm%2FMIh9WTbXUxiug8GMX06NoJiE4KEFxh6Tq1P5U0TBI%2FGFKwqNFe1284MmSYaRc7rWsPqEZDQqS4Bf3OE3R5QB9oza9SOg7jMfNGdr97LWExtre2e%2F8K9SW3i0Om%2FrOPlb%2FiJ1hec7JEwt8rLgAY64QGkaGF30jDnWpliEVUaP5NsnPGvuNs80y07XdE0CvZGhBGH75eI%2F82sUqVJJLmkhBLIi2WDLg7tKEsAh%2BHlyBpbMAtipZUley6Nswr9RlByCC0If8jXAIV3B14cFB1GUM9XEaxp%2BZLy4v%2BqYpo9FN2U7bV2Cl3JZJ9bLiBRep%2BnaWrd482FC4%2FW6fumaCozsvXQIsowkeQ%2Bk8KWoUmfyR364Z3ZNiEwdAMynPHWVR0%2B90NM2X8eA4i8djQNhS9dT0NasLD1L4FvlQh9Q8OrUZK2WbI7D8BzaNb0P1THdhaaWP8%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIA5MF2VVMNEYOEGH76%2F20210128%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20210128T165944Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Signature=82e6b38b3719feac0a88d1e674097d4c9b650185273b91b485d47fad2cd5d529)
+# Stap 2: Data ophalen
 
 <details>
   <summary></strong> (old stuff)</summary>
