@@ -1,5 +1,9 @@
 ### Data Cleaning van de RDW-datasets
 # Stap 1: Data ophalen
+
+<details>
+  <summary></strong> (old stuff)</summary>
+
 Ik ben begonnen met het maken van een connectie met de API met wat willekeurige data; dit lukte prima!
 Daarna ben ik een analyse gaan maken van de te gebruiken datapunten. Ze staat uitgebreid omschreven in de wiki en readme, maar hier anders nog even een samenvatting. 
 
@@ -106,4 +110,4 @@ Retrieved 109 records.
 
 ```
 
-ik deeenk dat ik moet gaan mappen hiervoor en samenvoegen. check mss even pointerproject voor hoe/wat
+</details>
